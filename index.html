@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text To speach converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+        
+    <div class="main">
+        <h1 class="heading"> Text to speach</h1>
+        <textarea placeholder="Write something..." id="text" class="text-read"></textarea>
+        <button class="btn" onclick="speechSynthesis.speak(new
+        SpeechSynthesisUtterance(text.value)
+    )">Submit</button>
+    </div>
+</body>
+
+</html>
